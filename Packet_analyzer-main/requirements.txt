@@ -1,0 +1,2 @@
+# Zero external dependencies required!
+# Uses only the Python 3.10+ standard library (struct, threading, dataclasses, argparse, collections, enum).
